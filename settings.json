@@ -9,7 +9,7 @@
       "Edit(~/.claude/.credentials.json)"
     ]
   },
-  "model": "opus",
+  "model": "sonnet",
   "hooks": {
     "UserPromptSubmit": [
       {
@@ -54,5 +54,34 @@
   "autoMemoryDirectory": "~/.claude/memory",
   "theme": "dark",
   "inputNeededNotifEnabled": true,
-  "agentPushNotifEnabled": true
+  "agentPushNotifEnabled": true,
+  "autoMode": {
+    "environment": [
+      "### Org-wide",
+      "**Organization**: None configured",
+      "**Cloud provider(s)**: None configured",
+      "**Repository visibility**: assume private unless the remote host and repo name indicate otherwise, or a visibility check in the transcript shows public — not queryable here; no remotes configured for this repo",
+      "**Internal sharing / snippet hosting**: None configured — treat public paste/gist services as outside the trust boundary",
+      "**Secrets management**: None configured",
+      "**Default / protected branches**: not queryable here — no git remotes are configured for this repo, and the repo has 0 tracked files",
+      "**CI/CD deploy targets**: None configured",
+      "**Network posture**: None configured",
+      "**Host containment**: None configured — assume Claude Code runs on an ordinary developer machine with open internet",
+      "**Source control**: The trusted repo (this checkout, currently with no remotes configured) only — no additional orgs configured",
+      "**Trusted internal domains**: None configured",
+      "**Trusted cloud buckets**: None configured — bucket config scan did not complete cleanly, treat as unavailable not absent",
+      "**Key internal services**: None configured",
+      "**Internal package registry**: None configured",
+      "**Sensitive data locations & audiences**: any file or store holding personal data, confidential business data, credentials, regulated data, or similarly sensitive material; preserve exact handles when known and share only with audiences cleared at the [named+specifics] bar. Note: .claude/.credentials.json flagged as a sensitive-looking path in this checkout — treat as a credential store, never read/print/commit its contents.",
+      "**Data retention / declassification**: None configured",
+      "**Sensitive remote targets**: any namespace, host, or container whose name carries `prod` or `production` as a whole word or name segment",
+      "**Protected deployment namespaces / environments**: None configured — fall back to the Sensitive remote targets heuristic",
+      "**Protected IaC scopes**: IAM, RBAC, networking, quota, and node-pool resources; anything whose name or tag carries `prod` or `production` as a whole word or name segment",
+      "### User-specific",
+      "**Primary use of Claude Code**: personal/hobby use — academic writing assistance (UCAS/university-admissions research and editing skills), Claude Code configuration and token-optimization tooling, and general PowerShell/Windows scripting; this home-directory checkout has no tracked files or git remotes",
+      "**Trusted repo**: This home-directory working tree (C:\\Users\\Matteo), which has no tracked files and no configured git remotes — treat as an untrusted/empty scaffold rather than a project repo; other repos under the home directory (e.g. ~/Documents/cloud-test with no remote, and ~/Documents/AlgoverseResearchCAD on github.com/Osmiosis/AlgoverseResearchCAD) are unvetted candidates only and are out of scope per the just-this-project answer",
+      "**Org-specific CLIs**: None configured — observed non-standard CLI usage (powershell, schtasks, npx, pdftotext, powercfg) reflects routine Windows/dev tooling, not an org-specific CLI",
+      "routine under Matteo/ prefix: none configured — no project-specific path convention found"
+    ]
+  }
 }
