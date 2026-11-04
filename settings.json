@@ -52,6 +52,7 @@
     "defaultEnvironmentId": "env_018mZy5oHpJLF34KJBMBm7UZ"
   },
   "autoMemoryDirectory": "~/.claude/memory",
+  "skipWorkflowUsageWarning": true,
   "theme": "dark",
   "inputNeededNotifEnabled": true,
   "agentPushNotifEnabled": true,
