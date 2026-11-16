@@ -54,6 +54,13 @@ Ask it to return, per subreddit: findings labelled by tier (**Flaired insider / 
 
 Don't just trust the self-reports. At minimum, independently re-check any single claim that will be presented as **Verified** with a quote, actually open the source link and confirm it says what the subagent claims. This project has already caught fabricated or mischaracterized claims in pasted third-party reports twice (see `feedback_verify_pasted_reports.md`) and unreliable AI-generated search summaries once during this skill's own test run, the same discipline applies here. If something looks off, either drop it or flag it as unverified rather than passing it through. If a subagent fails, times out, or returns something that doesn't fit "verified / inference / nothing found," treat that as its own "nothing found" rather than guessing what it might have meant.
 
+Three counting rules (adopted 2026-11-13 after a pasted report double counted one creator):
+- **Source families.** One person's videos, reposts and guest appearances on other channels count as one source. Two such items agreeing is not corroboration, and one of them contradicting the other is not a disagreement between sources.
+- **Outcome is not cause.** A successful applicant's own statement shows choices that were tolerated or helped, not what won the offer. Write "used in a successful application", never "got them in".
+- **Access level.** Say whether each point comes from a full transcript, automatic captions, a description, or a caption-only post. Never present a caption-only TikTok or reel as reviewed.
+
+**YouTube route.** `python -m yt_dlp` is installed on Matteo's home PC (2026-11-13). Use it before the browser for YouTube: `--flat-playlist --print "%(id)s | %(channel)s | %(title)s" "ytsearch5:<query>"` to find a video, `--skip-download --print "%(upload_date)s %(description)s"` for its date and description, and `--skip-download --write-auto-subs --sub-langs "en.*" --sub-format vtt` for its captions. Automatic captions are machine transcription: check wording against the video before quoting it in anything Matteo submits. If the module is missing on another machine, say so instead of installing without asking.
+
 ### 5. Output format
 
 Use this structure:
