@@ -9,7 +9,7 @@
       "Edit(~/.claude/.credentials.json)"
     ]
   },
-  "model": "sonnet",
+  "model": "opus",
   "hooks": {
     "UserPromptSubmit": [
       {
@@ -48,6 +48,7 @@
     "type": "command",
     "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"$HOME/.claude/statusline-command.ps1\""
   },
+  "advisorModel": "opus",
   "remote": {
     "defaultEnvironmentId": "env_018mZy5oHpJLF34KJBMBm7UZ"
   },
