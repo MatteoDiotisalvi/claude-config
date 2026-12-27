@@ -3,25 +3,9 @@
     "reason": "UCAS/university-admissions strategy, personal statement, or course-choice question for Matteo's applications.",
     "keywords": ["personal statement", "ucas", "admissions strategy", "ask the mentors", "what would.*think", "university choice", "which university", "degree apprenticeship"]
   },
-  "design": {
-    "reason": "Visual design canvas: mockup, wireframe, landing page, poster/flyer/brochure, UI screen design.",
-    "keywords": ["mockup", "wireframe", "landing page", "poster", "flyer", "brochure", "one-pager", "screen design", "ui design", "banner design"]
-  },
   "dataviz": {
     "reason": "Creating a chart, graph, plot, dashboard, or any data visualization.",
     "keywords": ["(make|create|build|draw|generate|show|need).{0,30}\\b(chart|graph|plot|dashboard)s?\\b", "\\b(bar|line|pie|scatter) (chart|graph|plot)", "dashboard", "data viz", "visualiz", "visualis", "sparkline", "heatmap", "stat tile"]
-  },
-  "artifact-design": {
-    "reason": "About to write/publish an HTML artifact; design pass is required before writing.",
-    "keywords": ["\\bartifact\\b", "publish.*page", "interactive page"]
-  },
-  "artifact-diagramming": {
-    "reason": "A diagram inside an artifact (flowchart, architecture diagram, system diagram).",
-    "keywords": ["\\bdiagram\\b", "flowchart", "flow chart", "architecture diagram"]
-  },
-  "artifact-capabilities": {
-    "reason": "An artifact needs live/shared state: a poll, sign-up sheet, checklist, saved data, or per-user content.",
-    "keywords": ["\\bpoll\\b", "sign-?up sheet", "shared state", "save.*response", "live data page", "leaderboard"]
   },
   "update-config": {
     "reason": "Changing Claude Code's own settings.json: hooks, permissions, allowlists, env vars.",
@@ -75,25 +59,9 @@
     "reason": "Security review of pending changes on the current branch.",
     "keywords": ["security review", "check.*for vulnerabilities", "security audit"]
   },
-  "anthropic-skills:academic-paper": {
-    "reason": "Academic paper writing pipeline: drafting, outlining, revising, or disclosure sections.",
-    "keywords": ["write.*paper", "academic paper", "guide my paper", "lit(erature)? review", "rebuttal audit", "ai disclosure"]
-  },
-  "anthropic-skills:academic-paper-reviewer": {
-    "reason": "Multi-perspective peer review of an academic manuscript.",
-    "keywords": ["peer review", "review.*manuscript", "referee report", "review my paper"]
-  },
-  "anthropic-skills:academic-pipeline": {
-    "reason": "Full research-to-publication pipeline (research, write, review, revise, finalize).",
-    "keywords": ["research to paper", "full paper workflow", "end-to-end paper", "paper pipeline"]
-  },
-  "anthropic-skills:academic-pptx": {
+  "academic-pptx:academic-pptx": {
     "reason": "Academic presentation: conference talk, thesis defense, lab meeting slides.",
     "keywords": ["conference talk", "thesis defense", "seminar slides", "academic presentation", "grant briefing"]
-  },
-  "anthropic-skills:database-lookup": {
-    "reason": "Querying a documented public database API (scientific/regulatory/financial).",
-    "keywords": ["database api", "regulatory database", "public database"]
   },
   "anthropic-skills:deep-research": {
     "reason": "Rigorous multi-source research, literature review, systematic review, or fact-check.",
@@ -107,17 +75,9 @@
     "reason": "Importing a memory export from another AI assistant.",
     "keywords": ["import.*memory", "memory export"]
   },
-  "anthropic-skills:literature-review": {
-    "reason": "Systematic literature review across academic databases (PubMed, arXiv, etc.).",
-    "keywords": ["systematic literature review", "pubmed", "biorxiv", "research synthesis"]
-  },
   "anthropic-skills:morning": {
     "reason": "The user's morning brief.",
     "keywords": ["morning brief", "\\bmy morning\\b"]
-  },
-  "anthropic-skills:paper-lookup": {
-    "reason": "Looking up a specific paper/DOI/PMID/arXiv id or citation.",
-    "keywords": ["\\bdoi\\b", "\\barxiv\\b", "\\bpmid\\b", "find.*paper", "look up.*paper", "citation graph"]
   },
   "anthropic-skills:pdf": {
     "reason": "Anything involving a PDF file: extract, merge, split, watermark, OCR, fill forms.",
@@ -127,19 +87,11 @@
     "reason": "Creating or editing a PowerPoint (.pptx) file, slide deck, or presentation template.",
     "keywords": ["\\.pptx", "\\.potx", "powerpoint", "slide deck", "\\bslides\\b", "presentation deck"]
   },
-  "anthropic-skills:scientific-writing": {
-    "reason": "Drafting/auditing a scientific manuscript with evidence provenance and reporting guidelines.",
-    "keywords": ["manuscript section", "reporting guideline", "scientific manuscript"]
-  },
   "anthropic-skills:skill-creator": {
     "reason": "Creating, editing, or benchmarking a Claude Code skill.",
     "keywords": ["create a skill", "new skill", "edit.*skill", "benchmark.*skill"]
   },
-  "anthropic-skills:usfiscaldata": {
-    "reason": "US Treasury Fiscal Data: national debt, treasury securities, federal spending/revenue.",
-    "keywords": ["national debt", "treasury securities", "fiscal data", "debt to the penny"]
-  },
-  "anthropic-skills:write": {
+  "write:write": {
     "reason": "Matteo's personal writing-voice profile applies to any text he could actually use, not just fresh writing: also editing, rewriting, revising, or drafting. Pure explanation/information requests (he'll only read the output) don't need it.",
     "keywords": [
       "(?=.*\\b(write|rewrite|re-write|edit|modify|revise|redraft|re-draft|draft|polish|proofread|rephrase|reword|shorten|tighten|improve|refine|finalize|finalise|amend|adjust)\\b)(?=.*\\b(essay|letter|email|e-mail|statement|report|paragraph|sentence|message|caption|post|bio|response|speech|memo|blurb|description|comment|reply|wording|phrasing|text|copy|script|apology|note|cover letter|draft)\\b)",

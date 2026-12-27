@@ -3,9 +3,9 @@
 These apply to every session, regardless of what project or folder is active.
 
 - Never use em dashes or en dashes in any writing produced for Matteo, in files, artifacts, or chat replies. Use a comma, a period, or parentheses instead. He removes them by hand when he sees them, so don't introduce them.
-- When Matteo asks for a prompt (for Perplexity, Gemini, another AI, or anything he will paste somewhere), always paste the full prompt text in the chat reply, in a code block he can copy. A saved file is optional extra and never a substitute. Don't just point to a file.
-- Check the auto memory system (`~/.claude/memory/MEMORY.md` and linked files, kept in its own private claude-memory repo, not the public claude-config repo) for standing context before assuming; it holds his role, ongoing projects, and prior feedback on how to work with him.
-- A `UserPromptSubmit` hook (`~/.claude/hooks/skill-suggester.ps1`, keyword table in `~/.claude/hooks/skill-triggers.json`) scans every prompt for likely-relevant skills and injects a "[skill-suggester hook]" block into context when it finds a match. It's a blunt keyword match, not a judgment call, so when that block appears: check each named skill against the actual request and either invoke it via the Skill tool or say in one line why it doesn't apply, don't silently ignore the block. False positives are expected and fine to dismiss; the point is nothing gets missed silently. If a real skill match keeps getting missed by the hook, add its trigger phrase to `skill-triggers.json` rather than just noting it and moving on.
+- When Matteo asks for a prompt (for Perplexity, Gemini, another AI, or anything he will paste somewhere), always paste the full prompt text in the chat reply, formatted as in the next rule. A saved file is optional extra and never a substitute. Don't just point to a file.
+- FIRM RULE: any text he will copy (messages, drafts, emails, prompts) is shown in a different colour AND wraps, so he never has to scroll horizontally. Wrap each paragraph or list item in its own single inline code span (single backticks, or double if the text contains a backtick), with a blank line between them. Never put prose in a fenced code block (it doesn't wrap) or a blockquote (side line). Don't hard-wrap lines by hand. Fenced code blocks are only for real code and commands.- Check the auto memory system (`~/.claude/memory/MEMORY.md` and linked files, kept in its own private claude-memory repo, not the public claude-config repo) for standing context before assuming; it holds his role, ongoing projects, and prior feedback on how to work with him.
+- A `UserPromptSubmit` hook (`~/.claude/hooks/skill-suggester.py`, keyword table in `~/.claude/hooks/skill-triggers.json`) scans every prompt for likely-relevant skills and injects a "[skill-suggester hook]" block into context when it finds a match. It's a blunt keyword match, not a judgment call, so when that block appears: check each named skill against the actual request and either invoke it via the Skill tool or say in one line why it doesn't apply, don't silently ignore the block. False positives are expected and fine to dismiss; the point is nothing gets missed silently. If a real skill match keeps getting missed by the hook, add its trigger phrase to `skill-triggers.json` rather than just noting it and moving on.
 
 # Clarifying questions
 
@@ -33,11 +33,8 @@ When helping with academic writing, editing, or rewriting:
 
 # Token and context habits
 
-- Use /clear between unrelated tasks (/rename first if you may resume). Prefer a fresh session over resuming a long idle one, since the cache expires after an hour.
-- Pick the model and effort at the start of a task and keep them fixed. Don't add or remove MCP servers mid-task.
 - Never trade quality for tokens: don't shorten answers, skip verification or lower effort on writing, research or analysis work.
 - Delegate bulk reading, test output and web searches to a subagent that returns only findings. Skip subagents for small tasks, since each one re-reads its own context.
-- Check /usage or /context when a session feels heavy.
 
 # Compact instructions
 

@@ -59,6 +59,9 @@ def main():
         prompt = json.loads(raw).get("prompt")
         if not prompt or not prompt.strip():
             return
+        # Automated messages (background tasks, other agents) are not the user's words.
+        if prompt.lstrip().startswith(("<task-notification", "<agent-message")):
+            return
         if not os.path.isfile(TRIGGERS_PATH):
             return
         with open(TRIGGERS_PATH, "r", encoding="utf-8-sig") as f:
